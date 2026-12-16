@@ -1,0 +1,6 @@
+# build artifacts
+cfim-cpp/bin/
+*.o
+__pycache__/
+# legacy duplicate upload
+uploads/
