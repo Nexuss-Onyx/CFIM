@@ -107,7 +107,8 @@ gate L-SUP.
   topic-level long reach; verbatim long copying is the expected weak spot. Gate L-LR measures
   it; if Phase V falsifies topic-level reach, the design is revisited, not excused.
 
-## 6. Parameter budget → 135M (draft, frozen after Phase V)
+## 6. Parameter budget → 135M (SUPERSEDED — see Design.md §9, the arithmetic of record;
+this v0.3 table under-counted; the formula and the counting gate live in SPECS/COMP-05/09)
 
 | Block | Config | Params |
 |---|---|---|
