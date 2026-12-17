@@ -2,3 +2,8 @@
 # Format: C#|GATE-ID|binary-relative-path|args   (one line per gate; component agents append)
 # Pre-seeded by the Architect. Component agents APPEND their lines at conformance.
 # Merge conflicts on this file are resolved by union (append-only discipline).
+C1|G-C1-1|cfim-l/sym/sym_gates|G-C1-1
+C1|G-C1-2|cfim-l/sym/sym_gates|G-C1-2
+C1|G-C1-3|cfim-l/sym/sym_gates|G-C1-3
+C1|G-C1-4|cfim-l/sym/sym_gates|G-C1-4
+C1|G-C1-5|cfim-l/sym/sym_gates|G-C1-5
