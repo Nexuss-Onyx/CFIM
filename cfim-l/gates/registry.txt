@@ -1,0 +1,4 @@
+# CFIM-L gate registry — single source of gate truth (SPECS/C10-GATES.md §4)
+# Format: C#|GATE-ID|binary-relative-path|args   (one line per gate; component agents append)
+# Pre-seeded by the Architect. Component agents APPEND their lines at conformance.
+# Merge conflicts on this file are resolved by union (append-only discipline).

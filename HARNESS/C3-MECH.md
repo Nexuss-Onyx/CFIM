@@ -43,8 +43,9 @@ Deliverables: `cfim-l/mech/*.h/.cpp`, gate binary `cfim-l/mech/mech_gates`, regi
 - Dimensions: input `d + 16` (slot state + type embedding), width H ∈ [128, 256] (default 160),
   outputs `2d` (g, raw ŝ); `s = s_min + softplus(ŝ)` with `s_min = 1e−3`; scale-head bias
   initialized so `s ≈ 0.5` at start (init contract of §3.4).
-- Gaussian log-density in the stable form of `SPECS/C4-ROUTE.md` §3.5 (shared helper allowed:
-  put it in `cfim-l/include/cfiml/gauss.h` — coordinate with C4 through that header).
+- Gaussian log-density via the Architect-defined shared header `cfim-l/include/cfiml/gauss.h`
+  (the stable form of `SPECS/C4-ROUTE.md` §3.5). The header EXISTS on main — conform to it;
+  amendments only by the Architect, in writing.
 - Log-domain accumulation for log-det; no autodiff, ever — gradients analytic from the kernels.
 - `eval` stateless and thread-safe (const, no mutable state).
 

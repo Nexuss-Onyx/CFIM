@@ -13,8 +13,9 @@ makes **the repository's exit code the conformance decision** — the discipline
 
 1. **Runner** — discovers component gate binaries (`cfim-l/<comp>/gates/<comp>_gates`), runs
    them, aggregates; exit 0 iff all green; per-gate lines `[PASS]/[FAIL]/[NOT-RUN (gated)]`.
-2. **Freeze auditor** — `git diff --stat cfim-cpp/` against the frozen commit; any change in a
-   component PR fails the run (C0 freeze).
+2. **Freeze auditor** — `git diff --stat cfim-cpp/` against the frozen commit hash in
+   `cfim-l/gates/frozen.txt` (pre-seeded by the Architect with the architecture-round commit;
+   the C0 agent verifies the pin); any change in a component PR fails the run (C0 freeze).
 3. **Law sweeper** — static scans over `cfim-l/`: (a) forbidden patterns list (`softmax`
    *similarity addressing*: query/key/dot-product addressing constructs; attention-head
    structures; per-position FFN stacks) — reviewed as a *report* plus targeted structural

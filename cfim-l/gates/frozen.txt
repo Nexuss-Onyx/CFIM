@@ -1,0 +1,3 @@
+# C0 freeze pin — cfim-cpp/ must match this commit (SPECS/C0-CCC.md §4, SPECS/C10-GATES.md §4.3)
+# Pre-seeded by the Architect with the architecture-round commit; the C0 agent verifies the pin.
+94ec366077ada2f4fecda6e7970531c5f73aef28

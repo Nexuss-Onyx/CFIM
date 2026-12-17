@@ -42,9 +42,9 @@ Deliverables: `cfim-l/route/*.h/.cpp`, gate binary `cfim-l/route/route_gates`, r
 
 ## Engineering direction (binding where it says "must")
 
-- Log-domain everywhere: `logsumexp` with max-shift; Gaussian log-density via the shared
-  `cfim-l/include/cfiml/gauss.h` stable form (coordinate with C3 — the header is yours to
-  co-own; the first of you to land it defines it, the other conforms).
+- Log-domain everywhere: `logsumexp` with max-shift; Gaussian log-density via the
+  Architect-defined shared header `cfim-l/include/cfiml/gauss.h`. The header EXISTS on
+  main — conform to it; amendments only by the Architect, in writing.
 - Responsibilities from log-weights via one exp-normalize pass; entropy computed with the
   `−Σ w log w` guarded form (0·log 0 = 0).
 - Defaults: summary width H_s = 64; type-embedding 16; outputs `F + F·m` scores; temperature
