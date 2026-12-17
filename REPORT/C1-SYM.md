@@ -1,6 +1,6 @@
 # REPORT — C1 Symbolizer & Codebook
 
-**Component:** C1 — SYM · **Date:** 2026-12-17
+**Component:** C1 — SYM · **Agent PR:** [#1](https://github.com/Nexuss-Onyx/CFIM/pull/1) · **Date:** 2026-12-17
 **Status:** `CONFORMANT`
 
 ## Gate table
