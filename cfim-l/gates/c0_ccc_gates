@@ -1,0 +1,10 @@
+#!/bin/sh
+# Build the dependency-free C++17 gate into a temporary location, then execute it.
+set -eu
+repo_root=$(CDPATH= cd -- "$(dirname -- "$0")/../.." && pwd)
+work_dir=$(mktemp -d "${TMPDIR:-/tmp}/cfim-c0-gates.XXXXXX")
+trap 'rm -rf "$work_dir"' EXIT HUP INT TERM
+c++ -std=c++17 -O2 -Wall -Wextra -I"$repo_root/cfim-cpp/include" \
+  "$repo_root/cfim-l/gates/c0_ccc_gates.cpp" -o "$work_dir/c0_ccc_gates"
+cd "$repo_root"
+"$work_dir/c0_ccc_gates" "$@"
