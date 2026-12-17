@@ -4,3 +4,8 @@
 # Merge conflicts on this file are resolved by union (append-only discipline).
 C0|G-C0-1|cfim-l/gates/c0_ccc_gates|
 C0|G-C0-2|cfim-l/gates/c0_ccc_gates|
+C1|G-C1-1|cfim-l/sym/sym_gates|G-C1-1
+C1|G-C1-2|cfim-l/sym/sym_gates|G-C1-2
+C1|G-C1-3|cfim-l/sym/sym_gates|G-C1-3
+C1|G-C1-4|cfim-l/sym/sym_gates|G-C1-4
+C1|G-C1-5|cfim-l/sym/sym_gates|G-C1-5

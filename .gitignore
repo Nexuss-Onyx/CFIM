@@ -4,3 +4,7 @@ cfim-cpp/bin/
 __pycache__/
 # legacy duplicate upload
 uploads/
+
+# C1 local build and generated corpus statistics
+/cfim-l/sym/sym_gates
+/cfim-l/sym/corpus_stats.tsv
